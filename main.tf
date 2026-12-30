@@ -1,12 +1,12 @@
 provider "aws" {
-region = "ap-northeast-1"
+region = "us-east-1"
 }
 
 terraform {
    backend "s3" {
-      bucket = "terraform-batch-43-jenkins"
+      bucket = "terraform-batch-43-jenkinss"
       key    = "state/terraform.tfstate"
-      region = "ap-southeast-2"
+      region = "us-east-1"
   }
 
 }
